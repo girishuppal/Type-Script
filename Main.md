@@ -15,7 +15,7 @@
 > Compile Typescript file
 `tsc main.ts`
 >
-> Watch file
+> Watch for file changes
 > tsc main.ts -w
 
 
@@ -27,3 +27,6 @@
 
 > Compile your Typescript code
 > `npx tsc hello.ts`
+>
+> Create tsconfig.json file
+> `tsc --init`
