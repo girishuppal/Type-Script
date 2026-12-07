@@ -21,6 +21,9 @@
 > `tsc-v`
 >
 
+> Override config file values <br>
+`tsc --noEmitOnError`
+
 > `npx tsc --init`
 >
 
