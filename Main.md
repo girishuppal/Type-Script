@@ -12,9 +12,18 @@
 > Install typescript globally 
 `npm install -g typescript`
 
-> tsc-v
+> Compile Typescript file
+`tsc main.ts`
 >
-> npx tsc --init
+> Watch file
+> tsc main.ts -w
+
+
+> `tsc-v`
 >
+
+> `npx tsc --init`
+>
+
 > Compile your Typescript code
-> npx tsc hello.ts
+> `npx tsc hello.ts`
