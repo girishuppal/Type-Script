@@ -1,0 +1,11 @@
+# One.ts
+# node_modules/
+# *.log
+
+build
+Code
+Code 001/build/js
+node_modules
+*.json
+*.ts
+!package.json

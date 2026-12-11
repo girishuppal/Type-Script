@@ -1,6 +1,6 @@
 # Type Script Commands
 
-> Install the compiler <br>
+> Install the compiler in your code directory <br>
 `npm install typescript --save-dev`
 
 > Install typescript globally <br>
@@ -29,6 +29,9 @@
 
 > Compile your Typescript code <br>
 > `npx tsc hello.ts`
->
+
 > Create tsconfig.json file <br>
 > `tsc --init`
+
+> Ignore tsconfig.json file
+> `tsc main.ts --ignoreConfig`
