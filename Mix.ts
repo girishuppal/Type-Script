@@ -111,6 +111,85 @@ class Emp{
   public email: string;
 }
 
+class Manager extends Emp{
+
+}
+
+
+// Generics
+
+function identity<MyType>(arg: MyType): MyType {
+  return arg;
+}
+
+let output1 = identity<string>("Hello");
+let output2 = identity<number>(200);
+
+interface ToDo{
+  title: string;
+  description: string;
+  completed: Boolean;
+  createdAt: Date;
+  assignedTo: string;
+}
+
+
+type PartialToDo = Partial<ToDo>;
+type RequiredToDo = Required<ToDo>;
+type ReadonlyToDo = Readonly<ToDo>;
+type ToDoPreview = Pick<ToDo, "title" | "completed">;
+type ToDoWithoutDate = Omit<ToDo, "createdAt">;
+
+
+// record
+
+type PageInfo = {
+  title: string;
+  url: string
+}
+
+type Pages = "home" | "about" | "contact";
+
+type Merged = Record<Pages, PageInfo>;
+
+
+// ReturnType
+
+function createUser(){
+  return {
+    id: 1,
+    name: "Girish",
+    email: "girish@girish.com"
+  };
+}
+
+type UserType = ReturnType<typeof createUser>;
+
+enum Direction{
+  Up = 1;
+  Down,
+  Left,
+  Right
+}
+
+let dir: Direction = Direction.Right;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
