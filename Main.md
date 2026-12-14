@@ -19,6 +19,13 @@
 > `npx tsc --init`
 
 
+> Compiles the code
+`tsc`
+
+> Run JavaScript
+> `node dist/file01.js`
+
+
 > Compile Typescript file <br>
 `tsc main.ts`
 
