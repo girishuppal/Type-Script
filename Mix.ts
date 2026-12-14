@@ -103,7 +103,13 @@ let xLength: number = (<string> x).length
 
 // Type guards
 
+// Class
 
+class Emp{
+  private name: string;
+  protected age: number;
+  public email: string;
+}
 
 
 
