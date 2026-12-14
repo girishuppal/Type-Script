@@ -6,20 +6,20 @@
 > Install typescript globally <br>
 > `npm i typescript -g`
 
-> Run the compiler installed in node_modules directory <br>
-`npx tsc`
-
 > Install typescript globally <br> 
 `npm install -g typescript`
+
+> Get Typescript version
+> `tsc-v` `tsc --version`
+
+> Run the compiler installed in node_modules directory <br>
+`npx tsc`
 
 > Compile Typescript file <br>
 `tsc main.ts`
 
 > Watch for file changes <br>
-> tsc main.ts -w
-
-> `tsc-v`
->
+> `tsc main.ts -w`
 
 > Override config file values <br>
 `tsc --noEmitOnError`
