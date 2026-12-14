@@ -1,5 +1,9 @@
 # Type Script Commands
 
+
+### Getting Started
+---
+
 > Install the compiler in your code directory <br>
 `npm install typescript --save-dev`
 
@@ -9,22 +13,23 @@
 > Install typescript globally <br> 
 `npm install -g typescript`
 
-> Get Typescript version
+> Get Typescript version <br> 
 > `tsc-v` `tsc --version`
+
+### Compile and run
+---
+
+> Compiles the code <br> 
+`tsc`
 
 > Run the compiler installed in node_modules directory <br>
 `npx tsc`
 
-> Install Typescript configuration in a project. Creates tsconfig.json file
+> Install Typescript configuration in a project. Creates tsconfig.json file <br> 
 > `npx tsc --init`
 
-
-> Compiles the code
-`tsc`
-
-> Run JavaScript
+> Run JavaScript <br> 
 > `node dist/file01.js`
-
 
 > Compile Typescript file <br>
 `tsc main.ts`
@@ -32,10 +37,11 @@
 > Watch for file changes <br>
 > `tsc main.ts -w`
 
+### Others
+---
+
 > Override config file values <br>
 `tsc --noEmitOnError`
-
-
 
 > Compile your Typescript code <br>
 > `npx tsc hello.ts`
@@ -43,7 +49,7 @@
 > Create tsconfig.json file <br>
 > `tsc --init`
 
-> Ignore tsconfig.json file
+> Ignore tsconfig.json file <br> 
 > `tsc main.ts --ignoreConfig`
 
 > Initialises brand new npm project
