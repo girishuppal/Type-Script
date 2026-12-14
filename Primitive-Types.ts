@@ -47,15 +47,61 @@ let user: { name: string, salary: number } = {
 // or Use Interface
 
 interface User{
+  readonly id: number
   name: string;
   salary: number;
+  email?: string
+
+  checkMVP(url: string): string
 }
 
 let user: User = {
+  id: 5,
   name: "Girish",
   salary: 6000
 }
 
+
+// Interfaces can be extended by types cannot
+
+interface Animal{
+  name: string;
+}
+
+interface Dog extends Animal{
+  breed: string
+}
+
+// Union Types (OR)
+type status = "New" | "Opened" | "Assigned" | 0 | 1 |5
+
+// Intersection Types (AND)
+interface Colorful{
+  color: string
+}
+
+interface Circle{
+radius: number;
+}
+
+type ColorfulCircle = Colorful & Circle
+
+// String literal types
+let direction: "east" | "west" | "north" | "south"
+direction = "west";
+
+// Numeric literal types
+let ranking: 1 | 2 | 3
+
+// Type assertions
+
+let x: unknown = "Hello World";
+let xLength: number = (x as string).length 
+// or
+let xLength: number = (<string> x).length 
+
+
+// Type guards
 
 
 
