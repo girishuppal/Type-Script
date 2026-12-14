@@ -3,5 +3,6 @@
 ### Data Type
 - string
 - number
+- boolean
 
 
