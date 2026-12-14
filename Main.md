@@ -15,6 +15,10 @@
 > Run the compiler installed in node_modules directory <br>
 `npx tsc`
 
+> Install Typescript configuration in a project. Creates tsconfig.json file
+> `npx tsc --init`
+
+
 > Compile Typescript file <br>
 `tsc main.ts`
 
@@ -24,8 +28,7 @@
 > Override config file values <br>
 `tsc --noEmitOnError`
 
-> `npx tsc --init`
->
+
 
 > Compile your Typescript code <br>
 > `npx tsc hello.ts`
@@ -35,3 +38,6 @@
 
 > Ignore tsconfig.json file
 > `tsc main.ts --ignoreConfig`
+
+> Initialises brand new npm project
+> `npm init -y`
