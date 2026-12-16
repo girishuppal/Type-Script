@@ -7,3 +7,15 @@
 - Bundles code with Rolldown (tree-shaking, minification, and chunking) to produce lean static assets for deployment
 - Helps in scaffolding a new project
 - Compile and bundle app code into optimized files ready for a web host or CDN
+
+
+Build tool converts your TypeScript file into JS file
+Combines many files in to few files (Bundler)
+Latest version - Vite 8 (March 2026)
+
+Vite runs app on the computer and updates the page, the moment you save
+Vite builds final files for users
+
+### Vite Commands
+
+vite build
