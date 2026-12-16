@@ -11,11 +11,11 @@
 
 ### Concepts
 
-- Components
-- JSX
-- Fragments
+- JSX `Javascript xml`
+- Components `reusable part of interface` `returns one element`
+- Fragments `returns multiple elements`
+- Props `inputs passed from parent component to child`
 - State
-- Props
 - Children
 - Conditional rendering
 - Lists & Keys
@@ -23,10 +23,19 @@
 - Effects
 - Refs
 - Reducers
-- Portals
+- Portals `createPortal`
 - Suspense
-- Memorization
+- Memoization
 - Server Components
 - Context
 - Hydration
 - Purity
+- useRef
+- useState
+- 
+
+- Virtual DOM `in memory description`
+- Reconciliation `figures out what changed`
+- Commit `when commit reaches the DOM`
+- Lifting state up
+- Mount `when react adds component to page`
