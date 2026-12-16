@@ -7,3 +7,26 @@
 - React uses file extension JSX (JavaScript XML)
 - Rendering Logic and UI Layout together
 - Virtual DOM (keeps lightweight copy of web pages structure in memory)
+
+
+### Concepts
+
+- Components
+- JSX
+- Fragments
+- State
+- Props
+- Children
+- Conditional rendering
+- Lists & Keys
+- Hooks
+- Effects
+- Refs
+- Reducers
+- Portals
+- Suspense
+- Memorization
+- Server Components
+- Context
+- Hydration
+- Purity
