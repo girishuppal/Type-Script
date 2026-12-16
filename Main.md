@@ -16,6 +16,9 @@
 > Get Typescript version <br> 
 > `tsc-v` `tsc --version`
 
+> Run Typescript checker
+> `tsc --noemit`
+
 ### Compile and run
 ---
 
