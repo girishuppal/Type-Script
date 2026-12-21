@@ -4,6 +4,23 @@
 ### Getting Started
 ---
 
+![Python](https://shields.io)
+
+> [!TIP]
+> Lorem Ipsum dolor <br>
+
+> [!NOTE]
+> Lorem Ipsum dolor <br>
+
+> [!IMPORTANT]
+> Lorem Ipsum dolor <br>
+
+> [!CAUTION]
+> Lorem Ipsum dolor <br>
+
+> [!WARNING]
+> This is a note
+
 > Install the compiler in your code directory <br>
 `npm install typescript --save-dev`
 
