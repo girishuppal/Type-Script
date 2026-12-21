@@ -4,7 +4,11 @@
 ### Getting Started
 ---
 
-![Python](https://shields.io)
+![Static Badge](https://img.shields.io/badge/any_text-you_like-blue)
+
+![Static Badge](https://img.shields.io/badge/github-repo-blue?logo=github)
+
+![Static Badge](https://img.shields.io/badge/coverage-95%25-orange)
 
 > [!TIP]
 > Lorem Ipsum dolor <br>
